@@ -15,6 +15,8 @@ All tools run 100% client-side in your browser with instant updates, zero sign-u
 | **NEPSE WACC & Share Calculator** | SEBON broker commission slabs, MeroShare WACC, CGT (5%/7.5%), Bonus/Right adjust | [Open NEPSE Calculator](https://toolshub.birendrasunar.com.np/2026/12/nepse-wacc-share-calculator-nepal.html) |
 | **NEA Electricity Bill Calculator** | Domestic 5A, 15A, 30A & 60A slabs, rebate (2%), and late fine breakdown | [Open NEA Bill Calculator](https://toolshub.birendrasunar.com.np/2026/12/nea-electricity-bill-calculator-nepal.html) |
 | **SIP Calculator Nepal** | Monthly SIP, Step-Up SIP, Inflation-Adjusted Wealth & Goal Planner in NPR | [Open SIP Calculator](https://sipcalculator.birendrasunar.com.np/) |
+| **Nepali Age Calculator (BS & AD + Loksewa)** | Exact Bikram Sambat (BS) & AD age conversion, days lived, and Loksewa PSC eligibility | [Open Nepali Age Calculator](https://toolshub.birendrasunar.com.np/p/nepali-age-calculator.html) |
+| **Gold & Jarti Calculator Nepal (Tola to Gram, Lal, Aana & Jyala)** | Tola, Gram, Lal & Aana conversion, Jarti wastage, Jyala making charge & 2% luxury tax | [Open Gold & Jarti Calculator](https://toolshub.birendrasunar.com.np/p/gold-calculator-nepal.html) |
 | **ToolsHub Nepal Directory** | Full index of free finance, education, and everyday calculators | [Visit ToolsHub Nepal](https://toolshub.birendrasunar.com.np/) |
 
 ---
@@ -45,6 +47,7 @@ For uneven 4-sided plots (`a, b, c, d`) with a measured diagonal (`e`), split in
 ## Tech Guides & Resources
 
 - **Main Blog:** [Birendra Sunar – Nepal Tech & Practical Guides](https://www.birendrasunar.com.np/)
+- **Land Units Guide:** [Ropani, Aana, Bigha & Kattha Guide](https://www.birendrasunar.com.np/2026/12/ropani-aana-bigha-kattha-land-units-nepal.html)
 - **Buying Guide:** [Best Noise Cancelling Headphones in Nepal (2026)](https://www.birendrasunar.com.np/2024/05/Best-Noise-Cancelling-Headphones.html)
 - **Government Guide:** [How to Check NID Card Status in Nepal Online](https://www.birendrasunar.com.np/2026/12/how-to-check-nid-card-status-nepal.html)
 
